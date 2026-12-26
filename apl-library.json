@@ -1,0 +1,20 @@
+{
+  "name": "simple_prompts_mcp",
+  "package": "simple-prompts-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة simple_prompts_mcp للغة APL",
+  "description": "مكتبة simple_prompts_mcp للغة APL. كلمات عربية للغة APL تلف حزمة simple_prompts_mcp.",
+  "entry": "simple_prompts_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "simple-prompts-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "simple_prompts_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-simple_prompts_mcp"
+}
