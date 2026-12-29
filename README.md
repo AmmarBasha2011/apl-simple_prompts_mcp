@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة simple_prompts_mcp للغة APL
 
 مكتبة simple_prompts_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `simple_prompts_mcp`.
